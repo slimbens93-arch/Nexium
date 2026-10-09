@@ -629,6 +629,18 @@
     .prose p { color: var(--stone-600); font-size: 1rem; line-height: 1.78; margin-bottom: 1.1rem; }
     .prose strong { color: var(--ink); }
     .note-box { max-width: 780px; margin: 1.75rem auto 0; background: var(--green-50); border: 1px solid var(--green-100); border-left: 3px solid var(--green-deep); border-radius: var(--r); padding: 1.1rem 1.35rem; font-size: .9rem; color: var(--stone-700); line-height: 1.6; }
+    /* ── Bloc pédagogique PAC air-air ── */
+    .sub-h { font-family: 'Sora', sans-serif; font-size: 1.1875rem; font-weight: 700; color: var(--ink); margin: 2.25rem 0 .85rem; }
+    .prose .sub-h:first-child { margin-top: 0; }
+    .prose ul.plain { list-style: none; margin: 0 0 1.1rem; display: grid; gap: .6rem; }
+    .prose ul.plain li { display: flex; gap: .7rem; align-items: flex-start; color: var(--stone-600); font-size: 1rem; line-height: 1.7; }
+    .prose ul.plain li .num { flex-shrink: 0; width: 1.4rem; height: 1.4rem; border-radius: 50%; background: var(--green-50); color: var(--green-deep); font-family: 'Sora', sans-serif; font-size: .78rem; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: .2rem; }
+    .schema-wrap { max-width: 980px; margin: 1.75rem auto 0; overflow-x: auto; background: var(--white); border: 1px solid var(--stone-200); border-radius: var(--r-lg); padding: 1.5rem 1.25rem 1rem; }
+    .schema-wrap svg { display: block; width: 100%; min-width: 700px; height: auto; }
+    .schema-legend { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; justify-content: center; margin-top: 1rem; font-size: .8125rem; color: var(--stone-500); }
+    .schema-legend span { display: inline-flex; align-items: center; gap: .45rem; }
+    .schema-legend i { width: 22px; height: 0; border-top-width: 2.5px; border-top-style: solid; display: inline-block; }
+    .schema-caption { max-width: 780px; margin: .9rem auto 0; font-size: .8125rem; color: var(--stone-400); text-align: center; line-height: 1.6; }
     .disclaimer { max-width: 780px; margin: 2.5rem auto 0; font-size: .8125rem; color: var(--stone-400); line-height: 1.6; border-top: 1px solid var(--stone-200); padding-top: 1.25rem; }
     .disclaimer a { color: var(--green-deep); }
 
@@ -944,6 +956,149 @@
     <div style="text-align:center;margin-top:3rem;" class="fade-up">
       <a href="https://nexium.argile.ai/acquisition/start?branchId=d8ef8376-35a4-48b6-a7d9-5a443ab86ad9" class="btn btn-primary btn-lg">
         Estimer mes économies
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- COMMENT FONCTIONNE LA PAC AIR-AIR -->
+  <section class="content-section paper" id="pac-air-air" aria-labelledby="airair-heading">
+    <div class="content-head fade-up">
+      <span class="eyebrow">Comprendre la technologie</span>
+      <h2 id="airair-heading">Comment fonctionne la pompe à chaleur air-air ?</h2>
+      <p>Avant de choisir un équipement, autant comprendre ce qu'il fait. Le principe est simple, et c'est lui qui explique les économies.</p>
+    </div>
+
+    <div class="prose fade-up">
+      <h3 class="sub-h">Le principe de fonctionnement</h3>
+      <p>La <strong>pompe à chaleur air-air</strong> ne fabrique pas de chaleur : elle la <strong>déplace</strong>. Elle puise les calories présentes dans l'air extérieur, y compris par temps froid, et les restitue à l'intérieur du logement sous forme d'air chaud. Sur un modèle réversible, le cycle s'inverse l'été pour rafraîchir. Ce <strong>fonctionnement thermodynamique</strong> repose sur deux types d'unités.</p>
+      <ul class="plain">
+        <li><span class="num">1</span><span><strong>L'unité extérieure</strong> capte les calories de l'air. Elles sont récupérées par un fluide caloporteur, appelé <strong>fluide frigorigène</strong>, qui circule entre les composants de la pompe à chaleur : évaporateur, compresseur, condenseur et détendeur. C'est ce qu'on appelle le <strong>cycle thermodynamique</strong>, celui qui permet les transferts de chaleur.</span></li>
+        <li><span class="num">2</span><span><strong>Les unités intérieures</strong>, aussi appelées <strong>splits</strong> ou ventilo-convecteurs, diffusent la chaleur, ou la fraîcheur, dans les pièces de la maison par <strong>ventilation</strong>. On compte une unité par pièce à traiter.</span></li>
+      </ul>
+      <div class="note-box">
+        <strong>Le chiffre qui compte : le SCOP.</strong> L'efficacité d'une pompe à chaleur air-air se mesure au <strong>coefficient de performance saisonnier</strong>, le SCOP, qui évalue son rendement sur une saison de chauffe entière, et non à un instant donné. Plus le SCOP est élevé, plus l'appareil est performant : un SCOP de 3 signifie que l'appareil produit 3 kWh de chaleur pour 1 kWh d'électricité consommé. Nexium ne propose que des modèles de classe énergétique A++ en monosplit et A+ en multisplit, en chauffage comme en rafraîchissement.
+      </div>
+
+      <h3 class="sub-h">Monosplit, multisplit ou gainable : quelle configuration pour votre logement ?</h3>
+      <p>Plusieurs configurations sont possibles, selon le nombre de pièces à traiter et les contraintes de votre logement. Le choix se fait pièce par pièce, lors de la visite technique, avec le frigoriste qui réalisera la pose.</p>
+    </div>
+
+    <div class="aid-table-wrap fade-up" style="margin-top:1.5rem">
+      <table class="aid-table">
+        <thead>
+          <tr><th scope="col">Configuration</th><th scope="col">Caractéristiques</th><th scope="col">Usage recommandé</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Monosplit</strong></td>
+            <td>1 unité extérieure et 1 unité intérieure</td>
+            <td>Petits logements, studios, ou une seule pièce de vie à chauffer</td>
+          </tr>
+          <tr>
+            <td><strong>Multisplit</strong></td>
+            <td>1 unité extérieure et plusieurs unités intérieures</td>
+            <td>Logements de plusieurs pièces, avec une température réglable pièce par pièce</td>
+          </tr>
+          <tr>
+            <td><strong>Gainable</strong></td>
+            <td>Unité intérieure dissimulée dans les combles ou un faux plafond, diffusion de l'air par un réseau de gaines</td>
+            <td>Logements neufs ou rénovation lourde, lorsque l'installation doit rester invisible</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="prose fade-up">
+      <div class="note-box">
+        <strong>Mural ou console : quel split choisir ?</strong> Les unités intérieures existent en deux formats. Le <strong>mural</strong> est fixé en hauteur sur un mur, avec une diffusion de l'air par le haut. La <strong>console</strong> s'installe en bas de mur, au-dessus des plinthes : c'est le format idéal pour remplacer un ancien radiateur électrique, sans modifier l'aménagement de la pièce.
+      </div>
+
+      <h3 class="sub-h">La pompe à chaleur air-air est-elle réversible ?</h3>
+      <p>La majorité des pompes à chaleur air-air sont <strong>réversibles</strong> : en inversant le cycle frigorifique, l'appareil passe du mode chauffage au mode rafraîchissement selon la saison. C'est pour cette raison qu'on parle souvent de <strong>climatisation réversible</strong> pour désigner une PAC air-air.</p>
+      <p>La réversibilité n'est toutefois pas systématique : elle dépend du modèle. Tous les équipements que nous installons sont réversibles, et nous vous indiquons la plage de température de fonctionnement avant la signature, un point qui compte en Alsace.</p>
+
+      <h3 class="sub-h">Le circuit frigorifique, étape par étape</h3>
+      <p>Pour chauffer ou rafraîchir un logement, l'appareil est chargé en <strong>fluide frigorigène</strong>. Ce fluide caloporteur circule dans un <strong>circuit fermé</strong>, et change d'état au fil du cycle. Voici le parcours en mode chauffage.</p>
+    </div>
+
+    <div class="schema-wrap fade-up">
+      <svg viewBox="0 0 940 420" role="img" aria-labelledby="schema-t schema-d" xmlns="http://www.w3.org/2000/svg">
+        <title id="schema-t">Circuit frigorifique d'une pompe à chaleur air-air réversible</title>
+        <desc id="schema-d">En mode chauffage, l'unité extérieure capte les calories de l'air par son évaporateur. Le compresseur élève la pression et la température du fluide. Le condenseur, dans le logement, restitue la chaleur à l'air intérieur. Le détendeur fait chuter la pression avant le retour vers l'unité extérieure. La vanne d'inversion permet de passer en mode rafraîchissement.</desc>
+        <defs>
+          <marker id="nx-ar-hot" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#15663C"/></marker>
+          <marker id="nx-ar-cold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#74C79A"/></marker>
+        </defs>
+        <g font-family="'Plus Jakarta Sans', system-ui, sans-serif">
+          <!-- cadres -->
+          <rect x="24" y="56" width="238" height="316" rx="14" fill="#F7F7F2" stroke="#DEDFD7"/>
+          <text x="143" y="84" text-anchor="middle" font-size="13" font-weight="700" fill="#15663C">Unité extérieure</text>
+          <rect x="678" y="56" width="238" height="316" rx="14" fill="#ECF6F0" stroke="#D6ECDF"/>
+          <text x="797" y="84" text-anchor="middle" font-size="13" font-weight="700" fill="#15663C">Dans le logement</text>
+
+          <!-- air extérieur -->
+          <text x="196" y="150" text-anchor="middle" font-size="11.5" fill="#5E645A">Air extérieur</text>
+          <path d="M196 158 L196 176" stroke="#878D82" stroke-width="2" fill="none" marker-end="url(#nx-ar-cold)"/>
+
+          <!-- echangeurs -->
+          <rect x="68" y="178" width="150" height="88" rx="10" fill="#FFFFFF" stroke="#B7BCB1"/>
+          <text x="143" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0E1411">Évaporateur</text>
+          <text x="143" y="230" text-anchor="middle" font-size="11" fill="#5E645A">capte les calories</text>
+          <text x="143" y="246" text-anchor="middle" font-size="11" fill="#5E645A">de l'air</text>
+
+          <rect x="722" y="178" width="150" height="88" rx="10" fill="#FFFFFF" stroke="#74C79A"/>
+          <text x="797" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0E1411">Condenseur</text>
+          <text x="797" y="230" text-anchor="middle" font-size="11" fill="#5E645A">restitue la chaleur</text>
+          <text x="797" y="246" text-anchor="middle" font-size="11" fill="#5E645A">dans la pièce</text>
+
+          <!-- emetteurs -->
+          <text x="814" y="296" text-anchor="middle" font-size="11" font-weight="700" fill="#15663C" letter-spacing=".04em">ÉMETTEURS</text>
+          <rect x="714" y="308" width="58" height="26" rx="13" fill="#FFFFFF" stroke="#D6ECDF"/><text x="743" y="325" text-anchor="middle" font-size="10.5" fill="#2C322B">Mural</text>
+          <rect x="780" y="308" width="66" height="26" rx="13" fill="#FFFFFF" stroke="#D6ECDF"/><text x="813" y="325" text-anchor="middle" font-size="10.5" fill="#2C322B">Console</text>
+          <rect x="854" y="308" width="62" height="26" rx="13" fill="#FFFFFF" stroke="#D6ECDF"/><text x="885" y="325" text-anchor="middle" font-size="10.5" fill="#2C322B">Gainable</text>
+
+          <!-- circuit haut : vapeur -->
+          <path d="M110 178 L110 118 L380 118" stroke="#74C79A" stroke-width="2.5" fill="none" stroke-dasharray="7 5" marker-end="url(#nx-ar-cold)"/>
+          <text x="258" y="108" text-anchor="middle" font-size="11.5" fill="#5E645A">Vapeur basse pression</text>
+
+          <rect x="384" y="94" width="128" height="48" rx="10" fill="#15663C"/>
+          <text x="448" y="123" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">Compresseur</text>
+
+          <path d="M512 118 L560 118" stroke="#15663C" stroke-width="2.5" fill="none" marker-end="url(#nx-ar-hot)"/>
+          <rect x="564" y="94" width="136" height="48" rx="10" fill="#FFFFFF" stroke="#15663C"/>
+          <text x="632" y="117" text-anchor="middle" font-size="12" font-weight="700" fill="#15663C">Vanne d'inversion</text>
+          <text x="632" y="132" text-anchor="middle" font-size="10" fill="#5E645A">chauffage ou fraîcheur</text>
+
+          <path d="M700 118 L797 118 L797 178" stroke="#15663C" stroke-width="2.5" fill="none" marker-end="url(#nx-ar-hot)"/>
+          <text x="760" y="108" text-anchor="middle" font-size="11.5" fill="#5E645A">Vapeur haute pression</text>
+
+          <!-- circuit bas : liquide -->
+          <path d="M722 240 L696 240 L696 336 L580 336" stroke="#15663C" stroke-width="2.5" fill="none" marker-end="url(#nx-ar-hot)"/>
+          <text x="646" y="356" text-anchor="middle" font-size="11.5" fill="#5E645A">Fluide haute pression</text>
+
+          <rect x="446" y="312" width="130" height="48" rx="10" fill="#FFFFFF" stroke="#878D82"/>
+          <text x="511" y="335" text-anchor="middle" font-size="13" font-weight="700" fill="#0E1411">Détendeur</text>
+          <text x="511" y="350" text-anchor="middle" font-size="10" fill="#5E645A">chute de pression</text>
+
+          <path d="M446 336 L110 336 L110 266" stroke="#74C79A" stroke-width="2.5" fill="none" stroke-dasharray="7 5" marker-end="url(#nx-ar-cold)"/>
+          <text x="282" y="356" text-anchor="middle" font-size="11.5" fill="#5E645A">Fluide basse pression</text>
+        </g>
+      </svg>
+      <div class="schema-legend">
+        <span><i style="border-top-color:#15663C"></i> Circuit chaud, haute pression</span>
+        <span><i style="border-top-color:#74C79A;border-top-style:dashed"></i> Circuit froid, basse pression</span>
+      </div>
+      <p class="schema-caption">Parcours du fluide en mode chauffage. En mode rafraîchissement, la vanne d'inversion inverse le sens du circuit : l'évaporateur prend le rôle du condenseur, et la chaleur de la maison est rejetée vers l'extérieur.</p>
+    </div>
+
+    <div class="prose fade-up" style="margin-top:2rem">
+      <p>Le circuit frigorifique est fermé et ne demande aucun entretien de votre part. Sa mise en service, en revanche, est une opération technique encadrée : elle doit être réalisée par une entreprise titulaire de l'<strong>attestation de capacité fluides frigorigènes</strong>. C'est le cas de tous les frigoristes avec lesquels nous travaillons.</p>
+    </div>
+
+    <div style="text-align:center;margin-top:2.5rem;" class="fade-up">
+      <a href="https://nexium.argile.ai/acquisition/start?branchId=d8ef8376-35a4-48b6-a7d9-5a443ab86ad9" class="btn btn-primary btn-lg">
+        Estimer mon projet
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
       </a>
     </div>
