@@ -6,10 +6,29 @@
   <title>Nexium — Électrification des usages &amp; pompes à chaleur (réseau RGE)</title>
   <meta name="description" content="Nexium, spécialiste de l'électrification des usages dans l'habitat : pose de pompes à chaleur par des installateurs RGE, montage des dossiers d'aides (MaPrimeRénov', prime énergie, Ma Prime Adapt') et valorisation des primes énergie.">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpolygon points='16,2 28,9 28,23 16,30 4,23 4,9' fill='%2374C79A'/%3E%3Cpolygon points='19,6 11,17 16,17 13,27 21,15 16,15' fill='%230C100E'/%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" href="fonts/plus-jakarta-sans-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/sora-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <style>
+    /* ── Polices hébergées en local (aucune requête vers Google) ── */
+    @font-face { font-family: 'Plus Jakarta Sans'; font-style: italic; font-weight: 400; font-display: swap;
+      src: url(fonts/plus-jakarta-sans-italic-latin.woff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: 'Plus Jakarta Sans'; font-style: italic; font-weight: 400; font-display: swap;
+      src: url(fonts/plus-jakarta-sans-italic-latin-ext.woff2) format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 400 800; font-display: swap;
+      src: url(fonts/plus-jakarta-sans-normal-latin.woff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 400 800; font-display: swap;
+      src: url(fonts/plus-jakarta-sans-normal-latin-ext.woff2) format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: 'Sora'; font-style: normal; font-weight: 600 800; font-display: swap;
+      src: url(fonts/sora-normal-latin.woff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: 'Sora'; font-style: normal; font-weight: 600 800; font-display: swap;
+      src: url(fonts/sora-normal-latin-ext.woff2) format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
     /* ── Reset ── */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -530,7 +549,7 @@
     .footer-col ul li a:hover { color: var(--brand); }
     .footer-bottom { padding-top: 1.75rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
     .footer-bottom p { font-size: .8125rem; color: rgba(255,255,255,.32); }
-    .footer-legal { display: flex; gap: 1.5rem; }
+    .footer-legal { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 1.5rem; }
     .footer-legal a { font-size: .8125rem; color: rgba(255,255,255,.32); text-decoration: none; }
     .footer-legal a:hover { color: rgba(255,255,255,.6); }
 
@@ -642,6 +661,12 @@
     .schema-legend i { width: 22px; height: 0; border-top-width: 2.5px; border-top-style: solid; display: inline-block; }
     .schema-caption { max-width: 780px; margin: .9rem auto 0; font-size: .8125rem; color: var(--stone-400); text-align: center; line-height: 1.6; }
     .disclaimer { max-width: 780px; margin: 2.5rem auto 0; font-size: .8125rem; color: var(--stone-400); line-height: 1.6; border-top: 1px solid var(--stone-200); padding-top: 1.25rem; }
+    .fr-mention { padding-top: 76px; background: var(--bg-dark); text-align: center; }
+    .fr-mention a { display: block; background: #fff; padding: .4rem .75rem; }
+    .fr-mention img { display: block; width: 100%; max-width: 560px; height: auto; margin: 0 auto; }
+    .prose ul.legal-list { margin: 0 0 1.1rem 1.25rem; color: var(--stone-600); line-height: 1.78; }
+    .prose ul.legal-list li { margin-bottom: .35rem; }
+    .prose a { color: var(--green-deep); }
     .disclaimer a { color: var(--green-deep); }
 
     .cta-banner { background: var(--bg-dark); padding: 4rem 1.5rem; text-align: center; position: relative; overflow: hidden; }
@@ -875,6 +900,10 @@
 
 
 <!-- ════════════════════════════════════ PAGE: ACCUEIL ════════════════════════════════════ -->
+<aside class="fr-mention" aria-label="Information du service public">
+  <a href="https://france-renov.gouv.fr/servicepublic" target="_blank" rel="noopener"><img src="france-renov-mention.png" width="700" height="150" alt="Avant de vous engager, le service public vous informe gratuitement pour préparer et sécuriser votre projet : www.france-renov.gouv.fr"></a>
+</aside>
+
 <div id="page-home" class="page active">
 
   <!-- HERO PHOTO -->
@@ -890,7 +919,7 @@
         </a>
         <a href="#" class="btn btn-glass btn-lg" onclick="showPage('aides'); return false;">Découvrir mes aides</a>
       </div>
-      <p class="hero-photo-trust"><span class="dot"></span> Installateurs RGE certifiés · Dossiers d'aides pris en charge à 100&nbsp;% · Alsace &amp; Île-de-France</p>
+      <p class="hero-photo-trust"><span class="dot"></span> Installateurs RGE certifiés · Accompagnement dans vos démarches d'aides · Alsace &amp; Île-de-France</p>
     </div>
   </section>
 
@@ -1284,7 +1313,7 @@
                   Envoyer ma demande
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </button>
-                <p class="form-disclaimer">En soumettant ce formulaire, vous acceptez d'être recontacté par Nexium dans le cadre de votre projet de rénovation. Vos données ne servent qu'au traitement de votre demande. <a href="mailto:info@nexiumfr.com">info@nexiumfr.com</a></p>
+                <p class="form-disclaimer">En soumettant ce formulaire, vous acceptez d'être recontacté par Nexium dans le cadre de votre projet de rénovation. Vos données ne servent qu'au traitement de votre demande. <a href="#" onclick="showPage('confidentialite'); return false;">Politique de confidentialité</a> · <a href="mailto:info@nexiumfr.com">info@nexiumfr.com</a></p>
               </div>
             </form>
           </div>
@@ -1352,7 +1381,7 @@
                   Soumettre ma candidature
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </button>
-                <p class="form-disclaimer">Votre candidature sera étudiée par notre équipe sous 48&nbsp;h ouvrées. Toutes les certifications RGE sont les bienvenues. <a href="mailto:info@nexiumfr.com">info@nexiumfr.com</a></p>
+                <p class="form-disclaimer">Votre candidature sera étudiée par notre équipe sous 48&nbsp;h ouvrées. Toutes les certifications RGE sont les bienvenues. En envoyant ce formulaire, vous acceptez que vos données soient traitées pour étudier votre candidature. <a href="#" onclick="showPage('confidentialite'); return false;">Politique de confidentialité</a> · <a href="mailto:info@nexiumfr.com">info@nexiumfr.com</a></p>
               </div>
             </form>
           </div>
@@ -2369,6 +2398,103 @@
 </div><!-- /page-conseils -->
 
 
+<!-- ════════════════════════════════════ PAGE: MENTIONS LÉGALES ════════════════════════════════════ -->
+<div id="page-mentions" class="page">
+  <div class="page-hero"><div class="container">
+    <div class="crumb"><a onclick="showPage('home')">Accueil</a> · Mentions légales</div>
+    <h1 class="display">Mentions légales</h1>
+    <p>Les informations légales relatives à l'éditeur et à l'hébergeur du site nexiumfr.com.</p>
+  </div></div>
+
+  <section class="content-section alt">
+    <div class="prose">
+      <h3 class="sub-h">Éditeur du site</h3>
+      <ul class="legal-list">
+        <li>Dénomination : <strong>Nexium</strong>, société par actions simplifiée (SAS)</li>
+        <li>Capital social : 5 000 €</li>
+        <li>Siège social : 135 rue d'Alésia, 75014 Paris</li>
+        <li>Immatriculation : RCS Paris 995 075 371</li>
+        <li>N° de TVA intracommunautaire : FR06 995 075 371</li>
+        <li>Contact : <a href="mailto:info@nexiumfr.com">info@nexiumfr.com</a>, <a href="tel:+33781170123">+33 7 81 17 01 23</a></li>
+        <li>Directeur de la publication : Slim Ben Said, président</li>
+      </ul>
+
+      <h3 class="sub-h">Hébergeur</h3>
+      <p>Le site est hébergé par GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis, téléphone +1 877 448 4820. Site : <a href="https://github.com" target="_blank" rel="noopener">github.com</a>.</p>
+
+      <h3 class="sub-h">Nature du site et indépendance</h3>
+      <p>Nexium est une entreprise privée. Ce site présente ses services d'accompagnement pour les projets de rénovation et d'électrification des usages, et la mise en relation avec des installateurs partenaires. Nexium n'est affiliée ni à l'État, ni à l'Anah, ni au réseau France Rénov'. Les noms, sigles et logos de dispositifs ou d'organismes tiers (MaPrimeRénov', certificats d'économies d'énergie, Éco-PTZ, RGE, Qualibat, QualiPAC) appartiennent à leurs propriétaires respectifs et sont utilisés uniquement pour informer.</p>
+
+      <h3 class="sub-h">Propriété intellectuelle</h3>
+      <p>Les textes, schémas, visuels et la structure du site sont la propriété de Nexium, sauf mention contraire. Toute reproduction ou réutilisation sans autorisation écrite préalable est interdite.</p>
+
+      <h3 class="sub-h">Responsabilité</h3>
+      <p>Les informations sur les aides, les montants et la réglementation sont indicatives et susceptibles d'évoluer. Elles ne constituent pas un engagement, ni un conseil juridique ou fiscal. L'éligibilité à une aide est appréciée par l'organisme qui la verse. Le site peut renvoyer vers des sites tiers (service-public.gouv.fr, economie.gouv.fr, france-renov.gouv.fr et le parcours de demande en ligne de notre prestataire) dont Nexium ne maîtrise pas le contenu.</p>
+
+      <h3 class="sub-h">Données personnelles</h3>
+      <p>Le traitement de vos données est détaillé dans notre <a href="#" onclick="showPage('confidentialite'); return false;">politique de confidentialité</a>.</p>
+
+      <h3 class="sub-h">Droit applicable</h3>
+      <p>Le présent site est soumis au droit français.</p>
+    </div>
+    <p class="disclaimer">Dernière mise à jour : 22 décembre 2026.</p>
+  </section>
+</div><!-- /page-mentions -->
+
+
+<!-- ════════════════════════════════════ PAGE: CONFIDENTIALITÉ ════════════════════════════════════ -->
+<div id="page-confidentialite" class="page">
+  <div class="page-hero"><div class="container">
+    <div class="crumb"><a onclick="showPage('home')">Accueil</a> · Confidentialité</div>
+    <h1 class="display">Politique de confidentialité</h1>
+    <p>Quelles données nous collectons, pourquoi, combien de temps nous les gardons, et comment exercer vos droits.</p>
+  </div></div>
+
+  <section class="content-section alt">
+    <div class="prose">
+      <h3 class="sub-h">Qui est responsable de vos données ?</h3>
+      <p>Le responsable du traitement est Nexium (voir les <a href="#" onclick="showPage('mentions'); return false;">mentions légales</a>). Pour toute question sur vos données : <a href="mailto:info@nexiumfr.com">info@nexiumfr.com</a>.</p>
+
+      <h3 class="sub-h">Quelles données collectons-nous ?</h3>
+      <p><strong>Formulaire propriétaire</strong> : prénom, nom, email, téléphone, type de logement, surface, système de chauffage, code postal et, si vous le souhaitez, un message libre.</p>
+      <p><strong>Formulaire installateur</strong> : prénom, nom, raison sociale, email, téléphone, zone d'intervention, volume de chantiers, certifications et message libre.</p>
+      <p>Nous ne vous demandons ni pièce d'identité, ni donnée bancaire, ni information sur vos revenus via ces formulaires. Merci de ne pas en saisir dans le champ « message ».</p>
+
+      <h3 class="sub-h">Pourquoi, et sur quelle base légale ?</h3>
+      <ul class="legal-list">
+        <li><strong>Répondre à votre demande</strong> : étudier votre éligibilité aux aides et vous mettre en relation avec un installateur partenaire RGE. Base : les mesures précontractuelles prises à votre demande.</li>
+        <li><strong>Étudier une candidature d'installateur</strong> et échanger avec vous sur un partenariat. Base : l'intérêt légitime de Nexium à constituer son réseau, ou les mesures précontractuelles.</li>
+      </ul>
+      <p>Vos données ne sont ni vendues, ni louées, ni utilisées pour de la publicité ciblée.</p>
+
+      <h3 class="sub-h">Qui reçoit vos données ?</h3>
+      <ul class="legal-list">
+        <li>L'équipe Nexium.</li>
+        <li>L'installateur partenaire auquel nous vous mettons en relation, uniquement pour traiter votre projet.</li>
+        <li>Nos prestataires techniques : <strong>FormSubmit</strong> (acheminement du formulaire par email), <strong>Google Workspace</strong> (messagerie), <strong>GitHub</strong> (hébergement du site, qui peut enregistrer l'adresse IP des visiteurs dans ses journaux techniques).</li>
+        <li><strong>Kelvin</strong> (app.go-kelvin.com), qui opère le simulateur en ligne ouvert par les boutons d'estimation. Les informations que vous y saisissez sont recueillies sur le site de ce prestataire.</li>
+      </ul>
+      <p>Certains de ces prestataires peuvent traiter des données hors de l'Union européenne. Pour connaître les pays concernés et les garanties applicables, écrivez-nous à <a href="mailto:info@nexiumfr.com">info@nexiumfr.com</a>.</p>
+
+      <h3 class="sub-h">Combien de temps conservons-nous vos données ?</h3>
+      <p>Trois ans à compter de notre dernier échange avec vous si aucun contrat n'est conclu. Si un contrat est conclu, les données sont conservées pendant la durée de la relation, puis archivées pendant les durées légales (comptabilité, garanties).</p>
+
+      <h3 class="sub-h">Cookies et traceurs</h3>
+      <p>Ce site n'utilise ni cookie publicitaire, ni outil de mesure d'audience, ni réseau social intégré. Les polices de caractères sont hébergées sur le site lui-même : aucune requête n'est envoyée à Google pour les afficher.</p>
+      <p>Une seule information est conservée dans votre navigateur (stockage local) : la date de votre dernière visite, pour indiquer les nouveaux articles de la rubrique Actualités. Elle reste sur votre appareil, n'est transmise à personne et peut être effacée à tout moment depuis les réglages de votre navigateur.</p>
+
+      <h3 class="sub-h">Vos droits</h3>
+      <p>Vous pouvez à tout moment demander l'accès à vos données, leur rectification, leur effacement, la limitation de leur traitement, leur portabilité, ou vous opposer à leur traitement. Écrivez-nous à <a href="mailto:info@nexiumfr.com">info@nexiumfr.com</a> ; nous répondons sous un mois. Vous pouvez aussi définir des directives sur le sort de vos données après votre décès.</p>
+      <p>Si vous estimez que vos droits ne sont pas respectés, vous pouvez saisir la CNIL : <a href="https://www.cnil.fr/fr/plaintes" target="_blank" rel="noopener">cnil.fr/fr/plaintes</a>.</p>
+
+      <h3 class="sub-h">Sécurité</h3>
+      <p>Le site est servi en HTTPS exclusivement. Les formulaires sont protégés contre les envois automatisés. L'accès à la messagerie qui reçoit vos demandes est limité à l'équipe Nexium.</p>
+    </div>
+    <p class="disclaimer">Dernière mise à jour : 22 décembre 2026.</p>
+  </section>
+</div><!-- /page-confidentialite -->
+
+
 <!-- ════════════════════════════════════ PAGE: DÉPANNAGE & ENTRETIEN ════════════════════════════════════ -->
 <div id="page-depannage" class="page">
   <div class="page-hero">
@@ -2475,8 +2601,9 @@
       <p>© <span id="footer-year"></span> Nexium SAS · Tous droits réservés</p>
       <div class="footer-legal">
         <a href="#" onclick="showPage('apropos'); return false;">Qui sommes-nous</a>
-        <a href="#">Mentions légales</a>
-        <a href="#">Confidentialité</a>
+        <a href="#" onclick="showPage('mentions'); return false;">Mentions légales</a>
+        <a href="#" onclick="showPage('confidentialite'); return false;">Confidentialité</a>
+        <a href="https://france-renov.gouv.fr/servicepublic" target="_blank" rel="noopener">Service public France Rénov'</a>
         <a href="mailto:info@nexiumfr.com">Contact</a>
       </div>
     </div>
@@ -2546,6 +2673,21 @@
 
   /* ── Form submission (envoi direct par email via FormSubmit, sans serveur) ── */
   var FORM_ENDPOINT = 'https://formsubmit.co/ajax/info@nexiumfr.com';
+  /* Anti-spam : le champ piège _honey est contrôlé aussi côté FormSubmit ; ici on filtre en plus les envois
+     automatisés (champ piège rempli, ou formulaire envoyé moins de 2,5 s après la première saisie). */
+  var MIN_FILL_MS = 2500;
+  function markFirstInteraction(form) {
+    var stamp = function() { if (!form.dataset.t0) form.dataset.t0 = String(Date.now()); };
+    form.addEventListener('input', stamp);
+    form.addEventListener('change', stamp);
+    form.addEventListener('focusin', stamp);
+  }
+  function looksAutomated(form) {
+    var trap = form.querySelector('input[name="_honey"]');
+    if (trap && trap.value) return true;
+    var t0 = Number(form.dataset.t0 || 0);
+    return !t0 || (Date.now() - t0) < MIN_FILL_MS;
+  }
 
   function showFormSuccess(type) {
     document.getElementById('form-owner').style.display = 'none';
@@ -2576,9 +2718,12 @@
   function handleSubmit(formId, type) {
     const form = document.getElementById(formId);
     if (!form) return;
+    markFirstInteraction(form);
     form.addEventListener('submit', function(e) {
       e.preventDefault();
       if (!form.checkValidity()) { form.reportValidity(); return; }
+      /* Envoi automatisé probable : on simule le succès sans rien envoyer, pour ne rien apprendre au robot. */
+      if (looksAutomated(form)) { showFormSuccess(type); return; }
 
       const btn = form.querySelector('button[type="submit"]');
       const original = btn ? btn.innerHTML : '';
