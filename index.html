@@ -688,6 +688,7 @@
     .hero-photo-overlay { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(8,12,10,.86) 0%, rgba(8,12,10,.55) 48%, rgba(8,12,10,.14) 100%), linear-gradient(0deg, rgba(8,12,10,.45), transparent 45%); }
     .hero-photo-inner { position: relative; z-index: 1; max-width: 1200px; margin: 0 auto; width: 100%; }
     .hero-photo h1 { font-size: clamp(2.5rem, 6vw, 4.25rem); color: #fff; max-width: 16ch; margin-bottom: 1.25rem; line-height: 1.06; }
+    .hero-photo-zone { color: #90D7B0; font-weight: 600; font-size: 1.25rem; line-height: 1.4; margin: -.35rem 0 1rem; }
     .hero-photo-sub { color: rgba(255,255,255,.84); font-size: 1.125rem; line-height: 1.7; max-width: 520px; margin-bottom: 2rem; }
     .hero-photo-actions { display: flex; flex-wrap: wrap; gap: .85rem; margin-bottom: 1.75rem; }
     .btn-glass { background: rgba(255,255,255,.12); color: #fff; border: 1.5px solid rgba(255,255,255,.32); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
@@ -911,6 +912,7 @@
     <div class="hero-photo-overlay"></div>
     <div class="hero-photo-inner">
       <h1 class="display" id="hero-heading">Votre maison,<br>mieux électrifiée.</h1>
+      <p class="hero-photo-zone">Pompes à chaleur · Grand Est et Île-de-France</p>
       <p class="hero-photo-sub">Pompe à chaleur, solaire, aides… Nexium vous accompagne pour rendre votre logement plus économe et plus confortable, avec des installateurs RGE certifiés.</p>
       <div class="hero-photo-actions">
         <a href="https://app.go-kelvin.com/simulator/nexium/config/81vpsd3bsx" class="btn btn-spark btn-lg">
@@ -919,7 +921,7 @@
         </a>
         <a href="#" class="btn btn-glass btn-lg" onclick="showPage('aides'); return false;">Découvrir mes aides</a>
       </div>
-      <p class="hero-photo-trust"><span class="dot"></span> Installateurs RGE certifiés · Accompagnement dans vos démarches d'aides · Alsace &amp; Île-de-France</p>
+      <p class="hero-photo-trust"><span class="dot"></span> Installateurs RGE certifiés · Accompagnement dans vos démarches d'aides · Grand Est &amp; Île-de-France</p>
     </div>
   </section>
 
@@ -1045,7 +1047,7 @@
 
       <h3 class="sub-h">La pompe à chaleur air-air est-elle réversible ?</h3>
       <p>La majorité des pompes à chaleur air-air sont <strong>réversibles</strong> : en inversant le cycle frigorifique, l'appareil passe du mode chauffage au mode rafraîchissement selon la saison. C'est pour cette raison qu'on parle souvent de <strong>climatisation réversible</strong> pour désigner une PAC air-air.</p>
-      <p>La réversibilité n'est toutefois pas systématique : elle dépend du modèle. Tous les équipements que nous installons sont réversibles, et nous vous indiquons la plage de température de fonctionnement avant la signature, un point qui compte en Alsace.</p>
+      <p>La réversibilité n'est toutefois pas systématique : elle dépend du modèle. Tous les équipements que nous installons sont réversibles, et nous vous indiquons la plage de température de fonctionnement avant la signature, un point qui compte dans le Grand Est.</p>
 
       <h3 class="sub-h">Le circuit frigorifique, étape par étape</h3>
       <p>Pour chauffer ou rafraîchir un logement, l'appareil est chargé en <strong>fluide frigorigène</strong>. Ce fluide caloporteur circule dans un <strong>circuit fermé</strong>, et change d'état au fil du cycle. Voici le parcours en mode chauffage.</p>
@@ -1460,7 +1462,7 @@
   </section>
 
   <section class="content-section paper">
-    <div class="content-head"><span class="eyebrow">Le partenariat Nexium</span><h2>Vous installez, on s'occupe de tout le reste</h2><p>Nous fédérons les installateurs RGE les plus sérieux d'Alsace et d'Île-de-France autour d'un principe simple.</p></div>
+    <div class="content-head"><span class="eyebrow">Le partenariat Nexium</span><h2>Vous installez, on s'occupe de tout le reste</h2><p>Nous fédérons les installateurs RGE les plus sérieux du Grand Est et d'Île-de-France autour d'un principe simple.</p></div>
     <ul class="benefits-list" role="list" style="max-width:800px">
       <li class="benefit-item">
         <div class="benefit-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/></svg></div>
@@ -1484,7 +1486,7 @@
       </li>
       <li class="benefit-item">
         <div class="benefit-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
-        <div class="benefit-text"><h4>Un réseau ancré localement</h4><p>Nous connaissons l'Alsace et l'Île-de-France, leurs particuliers, leurs contraintes. On parle le même langage que vous.</p></div>
+        <div class="benefit-text"><h4>Un réseau ancré localement</h4><p>Nous connaissons le Grand Est et l'Île-de-France, leurs particuliers, leurs contraintes. On parle le même langage que vous.</p></div>
       </li>
     </ul>
   </section>
@@ -1551,7 +1553,7 @@
     <ul class="checklist" style="margin-top:2.5rem">
       <li><span class="chk"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span><strong>Un interlocuteur unique</strong> — un seul contact, du premier conseil au versement des aides.</span></li>
       <li><span class="chk"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span><strong>La transparence</strong> — des primes énergie valorisés sans intermédiaire qui rogne, un reste à charge clair.</span></li>
-      <li><span class="chk"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span><strong>L'ancrage local</strong> — une connaissance fine de l'Alsace et de l'Île-de-France, de leurs particuliers et de leurs artisans.</span></li>
+      <li><span class="chk"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span><strong>L'ancrage local</strong> — une connaissance fine du Grand Est et de l'Île-de-France, de leurs particuliers et de leurs artisans.</span></li>
     </ul>
   </section>
 
@@ -1575,8 +1577,8 @@
       </div>
       <div class="info-card">
         <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
-        <h3>Ancrés en Alsace et en Île-de-France</h3>
-        <p>Présents en Alsace et en Île-de-France, nous connaissons le terrain, les particuliers et les artisans de ces régions. La proximité fait toute la différence.</p>
+        <h3>Ancrés dans le Grand Est et en Île-de-France</h3>
+        <p>Présents dans le Grand Est et en Île-de-France, nous connaissons le terrain, les particuliers et les artisans de ces régions. La proximité fait toute la différence.</p>
       </div>
     </div>
   </section>
@@ -1587,7 +1589,7 @@
     <div style="max-width:780px;margin:0 auto 3rem;background:var(--bg-dark);border-radius:var(--r-lg);padding:2rem 2.25rem;text-align:center;position:relative;overflow:hidden;">
       <span class="step-tag" style="background:rgba(116,199,154,.15);color:var(--brand);">Bientôt</span>
       <h3 style="color:#fff;margin:.85rem 0 .5rem;font-size:1.35rem;">Demain, Nexium partout en France</h3>
-      <p style="color:rgba(255,255,255,.64);margin:0 auto;max-width:580px;font-size:.975rem;line-height:1.65;">Aujourd'hui ancrés en Alsace et en Île-de-France, nous déployons progressivement notre réseau d'installateurs RGE pour accompagner les particuliers <strong style="color:#fff;">partout sur le territoire</strong>.</p>
+      <p style="color:rgba(255,255,255,.64);margin:0 auto;max-width:580px;font-size:.975rem;line-height:1.65;">Aujourd'hui ancrés dans le Grand Est et en Île-de-France, nous déployons progressivement notre réseau d'installateurs RGE pour accompagner les particuliers <strong style="color:#fff;">partout sur le territoire</strong>.</p>
     </div>
 
     <div class="info-grid">
@@ -1789,7 +1791,7 @@
       </ul>
       <p>L'été, le cycle s'inverse : vous disposez d'une climatisation, pour un coût de fonctionnement modéré. C'est l'équipement que Nexium installe en priorité, avec une <strong>TVA à 5,5 %</strong> sur la fourniture et la pose pour les modèles éligibles, dans un logement achevé depuis plus de deux ans.</p>
       <div class="note-box">
-        <strong>Notre conseil.</strong> Quand l'hiver est rigoureux et que la température extérieure descend vers −15 °C, la pompe à chaleur continue de fonctionner, mais son rendement baisse. En Alsace, nous conseillons donc de conserver un chauffage d'appoint, vos radiateurs électriques existants par exemple, qui ne serviront que quelques jours par an.
+        <strong>Notre conseil.</strong> Quand l'hiver est rigoureux et que la température extérieure descend vers −15 °C, la pompe à chaleur continue de fonctionner, mais son rendement baisse. Dans le Grand Est, nous conseillons donc de conserver un chauffage d'appoint, vos radiateurs électriques existants par exemple, qui ne serviront que quelques jours par an.
       </div>
     </div>
 
